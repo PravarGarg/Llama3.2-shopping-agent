@@ -9,7 +9,11 @@ the agent loop is written from scratch in Python.
 
 ## Demo
 
-<!-- Add a screenshot of a good conversation here -->
+<img width="1742" height="417" alt="image" src="https://github.com/user-attachments/assets/156643f2-0fdf-4915-bcfc-4fe2ceb80c2d" />
+<img width="1730" height="386" alt="image" src="https://github.com/user-attachments/assets/b301b1e9-0524-4707-989e-cac96b4aa7d5" />
+<img width="1737" height="305" alt="image" src="https://github.com/user-attachments/assets/13bfe7ab-f298-4bea-aa6c-083ef4b874fb" />
+
+
 
 ## How it works
 
@@ -52,22 +56,11 @@ Try: `earphones under 1000 for the gym`
 | `agent.py` | The agent loop and chat |
 | `products.csv`, `reviews.csv` | Cleaned data for 181 products |
 
-## What I learned
-
-- Small models can make up missing inputs. When I gave no budget, the model
-  searched with a budget of 0, so I check for this in code as well as in the prompt.
-
 ## Limitations
 
 - Covers three categories, and prices are from an old snapshot
 - Cannot filter by features such as "wired" yet
 - The model can still make mistakes, so check its answers
-
-## Next steps
-
-- [ ] Keyword search
-- [ ] Test on 20 requests and report the score
-- [ ] Streamlit chat page
 
 ## Data
 
